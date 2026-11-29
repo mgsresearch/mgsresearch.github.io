@@ -8,7 +8,7 @@
   --accent: #00274c;      /* Michigan blue */
   --link: #1a5fb4;
   --highlight: #fff7d6;   /* background for "featured" papers */
-  --maxw: 960px;
+  --maxw: 1120px;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -51,6 +51,7 @@ h2 {
   border-bottom: 1px solid var(--line); letter-spacing: -0.01em;
 }
 h3 { font-size: 17px; margin: 22px 0 10px; }
+h4 { font-size: 15px; margin: 16px 0 8px; color: var(--muted); font-weight: 600; }
 
 /* ----- Profile ----- */
 .profile { display: grid; grid-template-columns: 220px 1fr; gap: 36px; padding-top: 44px; align-items: start; }
@@ -58,7 +59,7 @@ h3 { font-size: 17px; margin: 22px 0 10px; }
 .profile h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: -0.02em; }
 .profile .chinese { font-weight: 400; color: var(--muted); font-size: 24px; margin-left: 6px; }
 .profile .title { color: var(--muted); margin: 0 0 14px; }
-.profile p { margin: 0 0 12px; }
+.profile p { margin: 0 0 12px; text-align: justify; hyphens: auto; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 14px 0 0; font-size: 15px; }
 .links a { font-weight: 500; }
 .market {
@@ -119,6 +120,7 @@ footer { max-width: var(--maxw); margin: 0 auto; padding: 24px 20px 40px; color:
 @media (max-width: 760px) {
   .nav-links { display: none; }
   .profile { grid-template-columns: 1fr; gap: 18px; text-align: left; }
+  .profile p { text-align: left; }
   .profile-photo { width: 150px; height: 150px; }
   .thrusts, .two-col { grid-template-columns: 1fr; }
   .pub { grid-template-columns: 1fr; gap: 12px; }
