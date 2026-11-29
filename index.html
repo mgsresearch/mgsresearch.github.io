@@ -82,24 +82,36 @@
   <h2>Research</h2>
   <div class="thrusts">
     <div class="thrust">
-      <video src="assets/video/oct-deformnet.mp4" poster="assets/img/oct-deformnet.jpg" autoplay muted loop playsinline></video>
+      <div class="pub-media">
+        <img src="assets/img/tumormap.jpg" alt="TumorMap platform">
+        <video class="hover-video" src="assets/video/tumormap.mp4" muted loop playsinline preload="none"></video>
+      </div>
       <div class="body">
-        <div class="tag">Perceive</div>
-        <h3>Multimodal 3D tissue mapping</h3>
+        <div class="tag">Topic 1 · Perceive</div>
+        <h3>Multimodal 3D tissue mapping and sensor fusion</h3>
+        <p>OCT · fluorescence · camera · ultrasound</p>
       </div>
     </div>
     <div class="thrust">
-      <video src="assets/video/shape-control.mp4" poster="assets/img/shape-control.jpg" autoplay muted loop playsinline></video>
+      <div class="pub-media">
+        <img src="assets/img/oct-deformnet.jpg" alt="OCT-DeformNet: OCT sensor, robot tooltip, and porcine OCT data">
+        <video class="hover-video" src="assets/video/oct-deformnet.mp4" muted loop playsinline preload="none"></video>
+      </div>
       <div class="body">
-        <div class="tag">Predict</div>
-        <h3>World models of tissue deformation</h3>
+        <div class="tag">Topic 2 · Predict</div>
+        <h3>Generalized 3D AI models of tissue deformation</h3>
+        <p>Micro-scale tissue shape deformation</p>
       </div>
     </div>
     <div class="thrust">
-      <video src="assets/video/tumormap.mp4" poster="assets/img/tumormap.jpg" autoplay muted loop playsinline></video>
+      <div class="pub-media">
+        <img src="assets/img/thumb-exvivo.jpg" alt="Ex vivo porcine palpation: tooltip trail and 3D OCT volume with target shape">
+        <video class="hover-video" src="assets/video/exvivo-palpation.mp4" muted loop playsinline preload="none"></video>
+      </div>
       <div class="body">
-        <div class="tag">Act</div>
-        <h3>Closed-loop sensing and interaction</h3>
+        <div class="tag">Topic 3 · Act</div>
+        <h3>Closed-loop sensing and interaction towards autonomous surgery</h3>
+        <p>Robot tool–tissue interactions</p>
       </div>
     </div>
   </div>
@@ -109,7 +121,7 @@
 <section id="publications">
   <h2>Publications</h2>
 
-  <h3>Selected Papers</h3>
+  <h3>Selected Papers and Abstracts</h3>
   <p class="note">Point to a figure to play its video.</p>
 
   <!-- ===== PAPER TEMPLATE (copy this block to add a paper) =====
@@ -172,8 +184,8 @@
   <!-- 3. OCT shape control -->
   <div class="pub featured">
     <div class="pub-media">
-      <img src="assets/img/shape-control.jpg" alt="Closed-loop tissue shape control">
-      <video class="hover-video" src="assets/video/shape-control.mp4" muted loop playsinline preload="none"></video>
+      <img src="assets/img/shape-control-exvivo.jpg" alt="Robot tooltip pose over palpation steps on ex vivo porcine tissue">
+      <video class="hover-video" src="assets/video/exvivo-palpation.mp4" muted loop playsinline preload="none"></video>
     </div>
     <div>
       <div class="pub-title">Robotic Optical Coherence Tomography-Guided Geometric Modeling of Soft Tissue: 3D Representations for Data-Driven Closed-Loop Shape Control</div>
@@ -182,7 +194,7 @@
       <div class="pub-desc">3D tissue representations from OCT that enable data-driven, closed-loop control of soft-tissue shape.</div>
       <div class="pub-links">
         <a href="https://arxiv.org/abs/2610.32961" target="_blank">arXiv</a>
-        <a href="assets/video/shape-control.mp4" target="_blank">Video</a>
+        <a href="assets/video/exvivo-palpation.mp4" target="_blank">Video</a>
         <!-- <a href="#">Code</a> -->
       </div>
     </div>
@@ -191,7 +203,7 @@
   <!-- Tracker-free ultrasound calibration (figure: Fig. 1 of arXiv:2609.22483) -->
   <div class="pub">
     <div class="pub-media">
-      <img src="assets/img/us-calibration.jpg" alt="Ultrasound sphere-marker localization" onerror="this.onerror=null;this.src='assets/img/figure-placeholder.svg'">
+      <img src="assets/img/us-calibration-dark.jpg" alt="Ultrasound sphere-marker localization" onerror="this.onerror=null;this.src='assets/img/figure-placeholder.svg'">
     </div>
     <div>
       <div class="pub-title">Tracker-Free Robotic Ultrasound Calibration with a Spherical-Marker Phantom and Threshold-Free Center Localization</div>
@@ -221,9 +233,29 @@
     </div>
   </div>
 
-  <!-- Robotics + OCT invited review (no figure: empty media column keeps the text aligned) -->
+  <!-- High-speed robotic ultrasound (SPIE 2026 abstract; cover from the talk, video = 10-joint scan demo at 2x) -->
   <div class="pub">
-    <div class="pub-media pub-media-empty" aria-hidden="true"></div>
+    <div class="pub-media">
+      <img src="assets/img/finger-us.jpg" alt="Robot ultrasound probe scanning a hand in a water tank">
+      <video class="hover-video" src="assets/video/finger-us-dark.mp4" muted loop playsinline preload="none"></video>
+    </div>
+    <div>
+      <div class="pub-title">High-Speed Robotic Ultrasound Scanning for Finger Joint Examination</div>
+      <div class="pub-authors"><span class="me">G. Ma</span>, K. Koo, X. Peng, M. Draelos, and X. Wang</div>
+      <div class="pub-venue">Proc. SPIE, Photons Plus Ultrasound: Imaging and Sensing, 2026, PC138510P <span class="award">(Abstract)</span></div>
+      <div class="pub-desc">A robotic ultrasound system that automatically scans all 10 finger joints in about one minute, with an adaptive AI-guided workflow for rheumatoid arthritis examination.</div>
+      <div class="pub-links">
+        <a href="https://doi.org/10.1117/12.3079320" target="_blank">Paper</a>
+        <a href="assets/video/finger-us-dark.mp4" target="_blank">Video</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Robotics + OCT invited review (figure: Fig. 2 of the paper) -->
+  <div class="pub">
+    <div class="pub-media">
+      <img src="assets/img/oct-review.jpg" alt="Robot-adjacent OCT configurations (Fig. 2 of the review)">
+    </div>
     <div>
       <div class="pub-title">Robotics and Optical Coherence Tomography: Current Works and Future Perspectives</div>
       <div class="pub-authors"><span class="me">G. Ma</span>, M. McCloud, Y. Tian, A. Narawane, H. Shi, R. Trout, R. P. McNabb, A. N. Kuo, and M. Draelos</div>
@@ -240,7 +272,7 @@
     <div class="pub-media">
       <!-- Placeholder: save the figure as assets/img/stitching.jpg and it replaces the placeholder automatically.
            Optional video: <video class="hover-video" src="assets/video/stitching.mp4" muted loop playsinline preload="none"></video> -->
-      <img src="assets/img/stitching.jpg" alt="Volumetric OCT data stitching" onerror="this.onerror=null;this.src='assets/img/figure-placeholder.svg'">
+      <img src="assets/img/stitching-end.jpg" alt="Volumetric OCT data stitching" onerror="this.onerror=null;this.src='assets/img/figure-placeholder.svg'">
       <video class="hover-video" src="assets/video/stitching.mp4" muted loop playsinline preload="none"></video>
     </div>
     <div>
@@ -277,7 +309,6 @@
   <div class="pub">
     <div class="pub-media">
       <img src="assets/img/n-mirror.jpg" alt="N-mirror robot system for laser surgery" onerror="this.onerror=null;this.src='assets/img/figure-placeholder.svg'">
-      <video class="hover-video" src="assets/video/n-mirror.mp4" muted loop playsinline preload="none"></video>
     </div>
     <div>
       <div class="pub-title">N-Mirror Robot System for Laser Surgery: A Simulation Study</div>
@@ -295,9 +326,9 @@
   <div class="pub">
     <div class="pub-media">
       <!-- Placeholder: save the figure as assets/img/stereocnc.jpg and it replaces the placeholder automatically.
-           Optional video: <video class="hover-video" src="assets/video/stereocnc.mp4" muted loop playsinline preload="none"></video> -->
+           Optional video: <video class="hover-video" src="assets/video/stereocnc-dark.mp4" muted loop playsinline preload="none"></video> -->
       <img src="assets/img/stereocnc.jpg" alt="StereoCNC robotic laser system" onerror="this.onerror=null;this.src='assets/img/figure-placeholder.svg'">
-      <video class="hover-video" src="assets/video/stereocnc.mp4" muted loop playsinline preload="none"></video>
+      <video class="hover-video" src="assets/video/stereocnc-dark.mp4" muted loop playsinline preload="none"></video>
     </div>
     <div>
       <div class="pub-title">StereoCNC: A Stereovision-Guided Robotic Laser System</div>
@@ -305,7 +336,7 @@
       <div class="pub-venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2021</div>
       <div class="pub-desc">Stereo cameras added to a robotic laser system so operators can pick ablation targets in the color image, reaching 0.13 mm average targeting error.</div>
       <div class="pub-links">
-        <a href="assets/video/stereocnc.mp4" target="_blank">Video</a>
+        <a href="assets/video/stereocnc-dark.mp4" target="_blank">Video</a>
         <a href="https://doi.org/10.1109/IROS51168.2021.9636050" target="_blank">Paper</a>
       </div>
     </div>
